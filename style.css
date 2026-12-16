@@ -54,7 +54,7 @@ main section{padding-block:0 12px}
 .proj{margin:0 0 18px}.proj h3{margin-bottom:.25em}
 .proj .refs{font-size:14px;color:var(--soft)}
 .side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:40px;align-items:start}
-.side img{width:100%;border-radius:12px}
+.side img{display:block;width:100%;height:auto;border-radius:12px}
 footer{border-top:1px solid var(--line);color:var(--soft);margin-top:72px;font-size:15px}
 footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 footer .links{display:flex;flex-wrap:wrap;gap:6px 20px}
