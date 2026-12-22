@@ -108,7 +108,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 20px}
 .mapgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
 .mapgrid .panel{margin-top:0}
 @media(min-width:900px){.mapgrid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
-.mapsvg{display:block;width:100%;height:auto;max-height:72vh;background:light-dark(#e4eeee,#141a1b);border-radius:12px}
+.mapsvg{display:block;width:100%;height:auto;background:light-dark(#e4eeee,#141a1b);border-radius:12px}
 .mapsvg .land,.mapsvg .state{fill:light-dark(#fbfcfc,#232a2c);stroke:light-dark(#b9c7c9,#435054)}
 .mapsvg .state.mx{fill:light-dark(#f1f4f4,#1c2224)}
 .mapsvg .lbl-state{fill:light-dark(#8a979a,#7f8d91);font-family:"Inter",system-ui,sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase}

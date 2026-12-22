@@ -78,7 +78,7 @@ window.RESEARCH = {
       blurb: "Cottonwood source population for the drought experiment: cuttings from 6 mother trees, 1,725 to 2,184 m elevation." },
     { id: "wbc", name: "Wet Beaver Creek", place: "Arizona", lat: 34.66, lon: -111.72, cat: "field", projects: ["cotton"], lab: "r",
       blurb: "Field soil from a Fremont cottonwood stand, used to grow the mycorrhizal inoculum for the cottonwood experiment." },
-    { id: "af", name: "Agua Fria National Monument", place: "Arizona", lat: 34.2, lon: -112.08, cat: "field", projects: ["cotton"], lab: "l", approx: true,
+    { id: "af", name: "Agua Fria National Monument", place: "Arizona", lat: 34.2, lon: -112.08, cat: "field", projects: ["cotton"], lab: "r", approx: true,
       blurb: "Riverbank soil from under tamarisk and under cottonwood, used for the soil-legacy treatment in the cottonwood experiment." },
     { id: "nau", name: "NAU greenhouse", place: "Flagstaff, Arizona", lat: 35.19, lon: -111.65, cat: "lab", projects: ["sorghum", "cotton"], lab: "l", approx: true,
       blurb: "Greenhouse at Northern Arizona University where I ran the Sorghum network experiments and grew the cottonwood cuttings." },

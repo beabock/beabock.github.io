@@ -149,7 +149,7 @@
     const n = webSel && nodes[webSel];
     const parent = n && n.kind === "project" ? n.theme : null;
     const kids = n && n.kind === "theme" ? D.projects.filter(p => p.theme === webSel).map(p => p.id) : n && n.kind === "center" ? D.themes.map(t => t.id) : [];
-    webBox.classList.toggle("has-sel", !!webSel);
+    webBox.classList.toggle("has-sel", !!n && n.kind !== "center");
     for (const id in pills) {
       const g = pills[id].g;
       g.classList.toggle("sel", id === webSel);
