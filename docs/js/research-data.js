@@ -1,0 +1,96 @@
+/* Content for the project web and research map on research.html.
+   Site locations: cottonwood source populations and Wet Beaver Creek from the
+   cottonwood manuscript (Appendix S1, Methods); each population marker is the mean
+   of its collection points, rounded. Belanglo State Forest from Vietorisz et al. 2025.
+   Markers flagged approx:true are placed by hand at the named place. */
+window.RESEARCH = {
+  center: {
+    id: "future", label: "Microbes that help or harm plants",
+    title: "Where this work is going",
+    blurb: "My lab will study which soil microbes shift between helping and harming plants, depending on their host, their neighbors and soil conditions.",
+    links: [["Research page", "#future"]]
+  },
+  themes: [
+    { id: "net", label: "Networks and symbiosis under stress", title: "Fungal networks and symbiosis under stress",
+      blurb: "How plants and fungi interact, including under drought and invasion.", links: [["Read more", "#networks"]] },
+    { id: "ml", label: "Machine learning for fungal ecology", title: "Machine learning for fungal ecology",
+      blurb: "Language models and graph neural networks applied to published and community data on fungi, and a tool for reporting the energy cost of that computing.", links: [["Read more", "#ml"]] },
+    { id: "col", label: "Collections, genomes and function", title: "Microbial collections, genomes and function",
+      blurb: "Using culture collections and genomes to ask how fungal lineages switch between pathogen, endophyte and decomposer.", links: [["Read more", "#collections"]] }
+  ],
+  projects: [
+    { id: "sorghum", theme: "net", label: "Sorghum fungal networks", title: "Fungal networks formed by a dark septate endophyte",
+      blurb: "I showed that a dark septate endophyte connects neighboring Sorghum bicolor plants and moves water between them, the first evidence of water transfer through a non-mycorrhizal fungal network.",
+      links: [["Communications Biology 2025", "https://doi.org/10.1038/s42003-025-08432-x"]] },
+    { id: "pine", theme: "net", label: "Pine and fungal co-invasion", title: "Pine and fungal co-invasion",
+      blurb: "As an NSF IRES fellow, I helped sample a pine-invaded eucalypt forest in New South Wales and ran and analyzed Biolog EcoPlate substrate-use assays.",
+      links: [["New Phytologist 2025", "https://doi.org/10.1111/nph.70363"]] },
+    { id: "cotton", theme: "net", label: "Cottonwood drought response", title: "Cottonwoods, drought and root fungi",
+      blurb: "I grew 574 cuttings from 43 cottonwood mother trees (two species and their hybrids) under drought and well-watered conditions. Hybrid ancestry predicted survival, growth allocation and ectomycorrhizal colonization.",
+      links: [["Preprint", "https://doi.org/10.64898/2026.12.12.773538"], ["Interactive site", "https://beabock.github.io/bock-cottonwood-drought-ancestry-2027/"]] },
+    { id: "llm", theme: "ml", label: "Endophyte literature mining", title: "Literature mining with language models",
+      blurb: "I used a locally run language model (Mistral 7B) to extract plant-fungal interactions, study locations and fungal guilds from more than 20,000 papers, then used those data to map geographic, taxonomic and socioeconomic biases in fungal endophyte research.",
+      links: [["Preprint", "https://doi.org/10.21203/rs.3.rs-8244775/v1"]] },
+    { id: "biobert", theme: "ml", label: "BioBERT trophic modes", title: "Extracting fungal trophic modes from text",
+      blurb: "I fine-tuned BioBERT to extract fungal trophic modes from published text.",
+      links: [["Research Ideas and Outcomes 2026", "https://doi.org/10.3897/rio.12.e176590"]] },
+    { id: "gnn", theme: "ml", label: "Community coalescence", title: "Predicting community coalescence",
+      blurb: "With Geoff Zahn, I am building graph neural networks that predict community composition after an inoculant enters a resident microbial community. Manuscript in preparation.",
+      links: [] },
+    { id: "carbon", theme: "ml", label: "CodeCarbonR", title: "Energy use of computational research",
+      blurb: "I wrote CodeCarbonR, an R package on CRAN that tracks the energy use and carbon emissions of R code, and reviewed how often environmental data scientists report these costs.",
+      links: [["CRAN", "https://doi.org/10.32614/CRAN.package.CodeCarbonR"], ["GitHub", "https://github.com/beabock/CodeCarbonR"], ["Preprint", "https://www.cambridge.org/engage/coe/article-details/6aa98aa9d1922e37d55c3e1b"]] },
+    { id: "nrrl", theme: "col", label: "NRRL genome curation", title: "Genome curation for the NRRL Culture Collection",
+      blurb: "At USDA-ARS I curate genome data for the NRRL Culture Collection and lead the re-identification of its 394 Trichoderma strains.",
+      links: [] },
+    { id: "hypo", theme: "col", label: "Hypocreales lifestyles", title: "Lifestyle switching in the Hypocreales",
+      blurb: "I am using a species tree of the Hypocreales to test how lineages move between pathogenic, endophytic and saprotrophic lifestyles.",
+      links: [] },
+    { id: "path", theme: "col", label: "Pathogens of mycorrhizal fungi", title: "Pathogens of mycorrhizal fungi",
+      blurb: "With Ben Sikes and Pedro Antunes, I am writing an invited New Phytologist Community Resource that defines pathogens of mycorrhizal fungi, proposes a six-tier evidence scale and includes a genomic screening pipeline.",
+      links: [] },
+    { id: "meta", theme: "col", label: "Cheatgrass rhizosphere metagenomics", title: "Rhizosphere metagenomics",
+      blurb: "I lead the analysis of 99 shotgun metagenomes from a greenhouse experiment on invasive cheatgrass and native squirreltail under drought.",
+      links: [] }
+  ],
+  ties: [
+    ["sorghum", "llm", "Both study fungal endophytes, one in experiments and one across the literature."],
+    ["llm", "biobert", "Both extract data on fungi from published papers."],
+    ["biobert", "hypo", "Both classify fungi by trophic mode or lifestyle."],
+    ["nrrl", "hypo", "Trichoderma is a genus in the Hypocreales."],
+    ["nrrl", "path", "Both rely on fungal genome data."],
+    ["pine", "gnn", "Both deal with organisms arriving in an established community."],
+    ["cotton", "meta", "Both are greenhouse experiments on drought and an invasive plant (tamarisk or cheatgrass)."],
+    ["carbon", "llm", "CodeCarbonR reports the energy cost of computational work like this."]
+  ],
+  sites: [
+    { id: "ic", name: "Indian Creek", place: "Utah", lat: 38.05, lon: -109.56, cat: "field", projects: ["cotton"], lab: "r",
+      blurb: "Cottonwood source population for the drought experiment: cuttings from 8 mother trees, 1,628 to 1,689 m elevation." },
+    { id: "oc", name: "Oak Creek", place: "Arizona", lat: 34.95, lon: -111.84, cat: "field", projects: ["cotton"], lab: "l",
+      blurb: "Cottonwood source population for the drought experiment: cuttings from 10 mother trees, 1,104 to 2,019 m elevation." },
+    { id: "jc", name: "Jack's Canyon", place: "Arizona", lat: 34.96, lon: -110.84, cat: "field", projects: ["cotton"], lab: "r",
+      blurb: "Cottonwood source population for the drought experiment: cuttings from 7 mother trees, 1,464 to 1,740 m elevation." },
+    { id: "lc", name: "Little Colorado River", place: "Arizona", lat: 34.31, lon: -109.36, cat: "field", projects: ["cotton"], lab: "r",
+      blurb: "Cottonwood source population for the drought experiment: cuttings from 6 mother trees, 1,808 to 1,860 m elevation." },
+    { id: "br", name: "Blue River", place: "Arizona", lat: 33.65, lon: -109.12, cat: "field", projects: ["cotton"], lab: "l",
+      blurb: "Cottonwood source population for the drought experiment: cuttings from 6 mother trees, 1,592 to 1,973 m elevation." },
+    { id: "sf", name: "San Francisco River", place: "New Mexico", lat: 33.74, lon: -108.84, cat: "field", projects: ["cotton"], lab: "r",
+      blurb: "Cottonwood source population for the drought experiment: cuttings from 6 mother trees, 1,725 to 2,184 m elevation." },
+    { id: "wbc", name: "Wet Beaver Creek", place: "Arizona", lat: 34.66, lon: -111.72, cat: "field", projects: ["cotton"], lab: "r",
+      blurb: "Field soil from a Fremont cottonwood stand, used to grow the mycorrhizal inoculum for the cottonwood experiment." },
+    { id: "af", name: "Agua Fria National Monument", place: "Arizona", lat: 34.2, lon: -112.08, cat: "field", projects: ["cotton"], lab: "l", approx: true,
+      blurb: "Riverbank soil from under tamarisk and under cottonwood, used for the soil-legacy treatment in the cottonwood experiment." },
+    { id: "nau", name: "NAU greenhouse", place: "Flagstaff, Arizona", lat: 35.19, lon: -111.65, cat: "lab", projects: ["sorghum", "cotton"], lab: "l", approx: true,
+      blurb: "Greenhouse at Northern Arizona University where I ran the Sorghum network experiments and grew the cottonwood cuttings." },
+    { id: "bel", name: "Belanglo State Forest", place: "New South Wales, Australia", lat: -34.52, lon: 150.26, cat: "field", projects: ["pine"], lab: "l",
+      blurb: "A eucalypt forest invaded by pines and their fungal partners, which I helped sample with an NSF IRES team based at the Hawkesbury Institute for the Environment." },
+    { id: "peo", name: "USDA-ARS NCAUR", place: "Peoria, Illinois", lat: 40.72, lon: -89.62, cat: "lab", projects: ["nrrl"], lab: "r", approx: true,
+      blurb: "Where I work as a postdoc. The National Center for Agricultural Utilization Research houses the NRRL Culture Collection." },
+    { id: "kl", name: "Kentucky Lake", place: "Kentucky and Tennessee", lat: 36.72, lon: -88.13, cat: "earlier", projects: [], lab: "l", approx: true,
+      blurb: "Undergraduate research: I used 3,471 museum specimens and 32 years of water quality data to track how freshwater mussel communities changed after the river was dammed.",
+      links: [["Journal of Freshwater Ecology 2023", "https://doi.org/10.1080/02705060.2023.2203712"]] },
+    { id: "yk", name: "Road River Group", place: "Yukon, Canada", lat: 64.6, lon: -138.4, cat: "earlier", projects: [], lab: "r", approx: true,
+      blurb: "Undergraduate lab work on marine shale samples for a long-term record of early to mid-Paleozoic ocean chemistry.",
+      links: [["Science Advances 2021", "https://doi.org/10.1126/sciadv.abf4382"]] }
+  ]
+};

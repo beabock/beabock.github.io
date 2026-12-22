@@ -18,17 +18,23 @@
 
 <main>
 <div class="pagehead ph-research"><div class="wrap"><h1>Research</h1>
-<p>My work asks how plants and fungi depend on each other, how those partnerships hold up under drought and invasion, and how computation can turn scattered data on fungi into predictions.</p></div></div>
+<p>I study how plants and fungi interact under drought and invasion, and I use computational methods to analyze data on fungi.</p></div></div>
 <div class="wrap">
+<section id="connect" class="theme viz">
+<h2 style="margin-top:0">How my projects connect</h2>
+<p class="lede">My projects fall under three themes. Select a project for a short summary, links to related projects and the sites where the work took place.</p>
+<div id="web" class="web"><svg role="group" aria-label="Diagram of my research themes and projects"></svg></div>
+<div id="web-panel" class="panel" aria-live="polite"></div>
+</section>
 
 <section id="networks" class="theme">
 <h2 style="margin-top:0">Fungal networks and symbiosis under stress</h2>
 <div class="figs"><figure><img src="img/ph-rootbox.jpg" alt="A clear plastic root box seen from the side, split into two soil compartments by a red barrier, with a seedling on the left." width="1000" height="750" loading="lazy"><figcaption>A divided root box, two weeks in.</figcaption></figure>
 <figure><img src="img/ph-cottonwood.jpg" alt="Young cottonwood saplings with yellow fall leaves in a fenced field plot, with mature cottonwoods behind." width="1000" height="750" loading="lazy"><figcaption>Young cottonwoods in a fenced field plot in fall.</figcaption></figure></div>
-<div class="proj"><h3>Can fungi other than mycorrhizal fungi connect plants?</h3>
-<p>Using <em>Sorghum bicolor</em> and a dark septate endophyte, I showed that a non-mycorrhizal fungus can link neighboring plants and move water between them, the first evidence of fungal-mediated water transfer by non-mycorrhizal fungi. This widens the set of fungi that belong in research on common fungal networks.</p>
+<div class="proj"><h3>Fungal networks formed by a dark septate endophyte</h3>
+<p>Using <em>Sorghum bicolor</em> and a dark septate endophyte, I showed that a non-mycorrhizal fungus can link neighboring plants and move water between them, the first evidence of water transfer through networks formed by a non-mycorrhizal fungus.</p>
 <p class="refs"><a href="https://doi.org/10.1038/s42003-025-08432-x">Bock et al. 2025, <em>Communications Biology</em></a> &middot; <a href="https://doi.org/10.1111/nph.20418">Rillig et al. 2025, <em>New Phytologist</em></a> (a Top 10 Mycorrhizal Research Paper of 2025) &middot; <a href="https://doi.org/10.1038/s41598-026-56653-9">Waschk et al. 2026, <em>Scientific Reports</em></a></p></div>
-<div class="proj"><h3>What does a fungal partner cost a tree in a drought?</h3>
+<div class="proj"><h3>Cottonwoods, drought and root fungi</h3>
 <p>I grew 574 cottonwood cuttings from 43 donor trees of two <em>Populus</em> species and their hybrids under drought and well-watered conditions, and led field sampling in a common garden of 209 trees. Hybrid ancestry predicted survival, growth allocation and ectomycorrhizal colonization.</p>
 <p class="refs"><a href="https://doi.org/10.64898/2026.12.12.773538">Bock et al., preprint</a> (submitted to <em>American Journal of Botany</em>) &middot; <a href="https://beabock.github.io/bock-cottonwood-drought-ancestry-2027/">Interactive site</a> &middot; <a href="https://doi.org/10.1111/1365-2745.70061">Seeley et al. 2025, <em>Journal of Ecology</em></a></p></div>
 <div class="proj"><h3>Pine-fungal co-invasion</h3>
@@ -38,12 +44,12 @@
 
 <section id="ml" class="theme">
 <h2 style="margin-top:0">Machine learning for fungal ecology</h2>
-<div class="proj"><h3>Can a computer read 20,000 papers and tell us something useful?</h3>
-<p>I built a pipeline around a locally run language model (Mistral 7B) that extracted plant-fungal interactions, geography and functional guilds from more than 20,000 publications, mapping the geographic, taxonomic and socioeconomic biases in fungal endophyte research. A fine-tuned BioBERT workflow does the same for fungal trophic modes.</p>
+<div class="proj"><h3>Literature mining with language models</h3>
+<p>I built a pipeline around a locally run language model (Mistral 7B) that extracted plant-fungal interactions, geography and functional guilds from more than 20,000 publications, mapping the geographic, taxonomic and socioeconomic biases in fungal endophyte research. I also fine-tuned BioBERT to extract fungal trophic modes.</p>
 <p class="refs"><a href="https://doi.org/10.21203/rs.3.rs-8244775/v1">Bock et al., preprint</a> &middot; <a href="https://doi.org/10.3897/rio.12.e176590">Bock 2026, <em>Research Ideas and Outcomes</em></a></p></div>
-<div class="proj"><h3>Predicting what happens when microbial communities mix</h3>
+<div class="proj"><h3>Predicting community coalescence</h3>
 <p>With Geoff Zahn (William &amp; Mary), I am developing graph neural networks that predict which members persist when two communities merge, as when an inoculant enters a resident soil community. I am testing the models on grassland, forest and human gut communities. Manuscript in preparation.</p></div>
-<div class="proj"><h3>The energy footprint of computational research</h3>
+<div class="proj"><h3>Energy use of computational research</h3>
 <p>I reviewed how often environmental data scientists report the energy cost of their computing, and built CodeCarbonR, an R package on CRAN that tracks the energy use and carbon emissions of R code.</p>
 <p class="refs"><a href="https://www.cambridge.org/engage/coe/article-details/6aa98aa9d1922e37d55c3e1b">Bock et al., preprint</a> &middot; <a href="https://doi.org/10.32614/CRAN.package.CodeCarbonR">CodeCarbonR on CRAN</a> &middot; <a href="https://github.com/beabock/CodeCarbonR">GitHub</a></p></div>
 </section>
@@ -51,21 +57,32 @@
 <section id="collections" class="theme">
 <h2 style="margin-top:0">Microbial collections, genomes and function</h2>
 <div class="figs one"><figure><img src="img/ph-plates.jpg" alt="Dozens of Petri dishes of fungal cultures in white, tan, gray and rust colors laid out on a black lab bench." width="1000" height="750" loading="lazy"><figcaption>Fungal cultures on the bench.</figcaption></figure></div>
-<div class="proj"><h3>What is hiding in a microbial collection?</h3>
+<div class="proj"><h3>Genome curation for the NRRL Culture Collection</h3>
 <p>At USDA-ARS I curate genome data for the NRRL Culture Collection, which distributes more than 95,000 microbial strains free of charge. I link strains to public sequence data, correct names using sequence evidence, and lead the re-identification of all 394 <em>Trichoderma</em> strains in the collection with Irina Druzhinina (Royal Botanic Gardens, Kew) and Lea Atanasova (BOKU University).</p></div>
-<div class="proj"><h3>How do fungi switch lifestyles?</h3>
+<div class="proj"><h3>Lifestyle switching in the Hypocreales</h3>
 <p>Using a species tree of the Hypocreales, which includes the crop pathogen <em>Fusarium</em> and the biocontrol fungi <em>Trichoderma</em>, <em>Beauveria</em> and <em>Metarhizium</em>, I am testing how lineages move between pathogenic, endophytic and saprotrophic lifestyles.</p></div>
-<div class="proj"><h3>When are fungi pathogens of mycorrhizal fungi?</h3>
+<div class="proj"><h3>Pathogens of mycorrhizal fungi</h3>
 <p>With Ben Sikes (University of Kansas) and Pedro Antunes (Algoma University), I am writing an invited <em>New Phytologist</em> Community Resource that defines pathogens of mycorrhizal fungi, sets out a six-tier evidence scale and provides a genomic screening pipeline.</p></div>
 <div class="proj"><h3>Rhizosphere metagenomics</h3>
 <p>I lead the analysis of 99 shotgun metagenomes from a USDA greenhouse experiment on invasive cheatgrass and native squirreltail under drought, including a catalog of 271 metagenome-assembled genomes.</p></div>
 </section>
 
-<section class="theme">
+<section id="map" class="theme viz">
+<h2 style="margin-top:0">Field sites and labs</h2>
+<div class="mapbar"><div class="seg" role="group" aria-label="Map view"><button type="button" data-view="sw">Southwest US</button><button type="button" data-view="world">World</button></div>
+<p class="key"><span class="k field"></span>Field site <span class="k lab"></span>Lab or greenhouse <span class="k earlier"></span>Earlier work</p></div>
+<div class="mapgrid"><svg class="mapsvg" role="group"></svg><div id="map-panel" class="panel" aria-live="polite"></div></div>
+<div id="site-list" class="sitelist"></div>
+</section>
+
+<section id="future" class="theme">
 <h2 style="margin-top:0">Where this work is going</h2>
-<p>Next, I want to predict what a fungus will do in a given setting: when the same lineage acts as a partner, a passenger or a pathogen, and what that means for plant health and for the safe use of fungi in agriculture and restoration. My lab will combine culture collections and genomes, controlled experiments, and machine learning on the published record to build those predictions and test them.</p>
+<p>My lab will study which soil microbes shift between helping and harming plants, depending on their host, their neighbors and soil conditions. One line of work will ask how changes in plant communities, such as invasion and drought, change what soil microbes do. The other will ask how microbial lifestyles evolve and whether genomes can predict them, which could help screen inoculant strains before they are used.</p>
 </section>
 </div>
+<script src="js/map-shapes.js"></script>
+<script src="js/research-data.js"></script>
+<script src="js/research-viz.js"></script>
 </main>
 
 <footer id="contact"><div class="wrap">
